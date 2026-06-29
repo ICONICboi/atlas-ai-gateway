@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+diffusers
+transformers
+accelerate
+torch
+torchvision
+imageio
+imageio-ffmpeg
+safetensors
+pydantic
