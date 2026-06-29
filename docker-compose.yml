@@ -1,0 +1,40 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: atlas-mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - atlas_mongo_data:/data/db
+
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    container_name: atlas-backend
+    ports:
+      - "9000:9000"
+    environment:
+      MONGO_URI: mongodb://mongo:27017
+      MONGO_DB_NAME: atlas_db
+      VLLM_BASE_URL: http://host.docker.internal:8000/v1
+      VLLM_MODEL: Qwen/Qwen2.5-Coder-7B-Instruct-AWQ
+      FLUX_BASE_URL: http://host.docker.internal:8010
+      FLUX_MODEL: stabilityai/sd-turbo
+      VIDEO_BASE_URL: http://host.docker.internal:8020
+      VIDEO_MODEL: cerspense/zeroscope_v2_576w
+    depends_on:
+      - mongo
+
+  frontend:
+    build:
+      context: ./atlas-ui
+      dockerfile: Dockerfile
+    container_name: atlas-frontend
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
+
+volumes:
+  atlas_mongo_data:
