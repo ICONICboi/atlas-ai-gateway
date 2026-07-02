@@ -1,11 +1,11 @@
-fastapi
-uvicorn[standard]
-diffusers
+diffusers==0.38.0
+fastapi==0.139.0
+pydantic==2.13.4
+torch==2.12.1
+torchvision
 transformers
 accelerate
-torch
-torchvision
+uvicorn[standard]
 imageio
 imageio-ffmpeg
 safetensors
-pydantic

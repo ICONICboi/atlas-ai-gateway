@@ -9,6 +9,17 @@ body {
   color: #f4f7fb;
 }
 
+html,
+body,
+#root {
+  min-height: 100%;
+  background: #050608;
+}
+
+h1, h2, h3, h4, h5, h6, small {
+  color: #f4f7fb;
+}
+
 button, input, textarea, select {
   font: inherit;
 }
@@ -61,6 +72,7 @@ button, input, textarea, select {
 
 .brand h1 {
   margin: 0;
+  color: #f4f7fb;
 }
 
 .brand p {
@@ -94,10 +106,12 @@ button:hover {
   display: grid;
   grid-template-columns: 300px 1fr;
   height: 100vh;
+  background: #050608;
+  overflow: hidden;
 }
 
 .sidebar {
-  border-right: 1px solid #222832;
+  border-right: 1px solid #10141b;
   background: #070a0f;
   padding: 18px;
   overflow: auto;
@@ -146,6 +160,7 @@ button:hover {
   gap: 8px;
   align-items: center;
   font-size: 16px;
+  color: #f4f7fb;
 }
 
 .workspace {
@@ -156,12 +171,13 @@ button:hover {
 
 .topbar {
   padding: 18px 24px;
-  border-bottom: 1px solid #222832;
+  border-bottom: 1px solid #10141b;
   background: #05070b;
 }
 
 .topbar h2 {
   margin: 0;
+  color: #f4f7fb;
 }
 
 .topbar p {
@@ -221,7 +237,7 @@ pre {
   grid-template-columns: 1fr auto;
   gap: 10px;
   padding: 18px 24px;
-  border-top: 1px solid #222832;
+  border-top: 1px solid #10141b;
   background: #05070b;
 }
 
