@@ -564,3 +564,7 @@ pydantic
 - Do not upload `.env` files.
 - Start only the model server you need if GPU memory is limited.
 - vLLM, image generation, and video generation are external optional services.
+
+Made By
+  - Garv Sood (https://github.com/ICONICboi)
+  - Vipul Verma (https://github.com/vipul219-lab)
